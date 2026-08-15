@@ -1,0 +1,10 @@
+{
+"SpaProxyServer": {
+"ServerUrl": "https://localhost:55489",
+"RedirectUrl": "",
+"LaunchCommand": "npm run dev",
+"WorkingDirectory": "C:\\Repositories\\Watairmosphere\\WatairmosphereStack\\WatairmosphereStack.Server\\..\\watairmospherestack.client",
+"MaxTimeoutInSeconds": "120",
+"KeepRunning": "false"
+}
+}
