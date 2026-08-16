@@ -1,7 +1,0 @@
-<Solution>
-  <Project Path="watairmospherestack.client/watairmospherestack.client.esproj">
-    <Build />
-    <Deploy />
-  </Project>
-  <Project Path="WatairmosphereStack.Server/WatairmosphereStack.Server.csproj" />
-</Solution>

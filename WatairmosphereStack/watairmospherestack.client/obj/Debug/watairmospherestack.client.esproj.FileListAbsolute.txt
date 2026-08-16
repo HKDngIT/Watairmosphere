@@ -1,1 +1,0 @@
-C:\Repositories\Watairmosphere\WatairmosphereStack\watairmospherestack.client\obj\Debug\watairmospherestack.client.esproj.CoreCompileInputs.cache

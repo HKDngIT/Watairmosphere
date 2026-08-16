@@ -1,0 +1,6 @@
+@WatairmosphereServer_HostAddress = http://localhost:5117
+
+GET {{WatairmosphereServer_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
