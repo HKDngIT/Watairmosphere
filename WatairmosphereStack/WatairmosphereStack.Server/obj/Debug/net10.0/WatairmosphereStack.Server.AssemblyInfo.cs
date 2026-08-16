@@ -15,7 +15,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("WatairmosphereStack.Server")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f90f8832a09c50f936743cdd715359c7a23b7ad9")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9c9381fb74c81b84fcce770fe007e6df0e46a4a0")]
 [assembly: System.Reflection.AssemblyProductAttribute("WatairmosphereStack.Server")]
 [assembly: System.Reflection.AssemblyTitleAttribute("WatairmosphereStack.Server")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
