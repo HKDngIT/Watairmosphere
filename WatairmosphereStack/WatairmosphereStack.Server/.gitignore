@@ -1,0 +1,85 @@
+# =========================================================
+# .NET / ASP.NET Core
+# =========================================================
+
+bin/
+obj/
+
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+*.log
+*.local.json
+
+# Visual Studio
+.vs/
+
+# Rider
+.idea/
+
+# Build / generated artifacts
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Dd]ebug/
+[Rr]elease/
+
+# .NET generated files
+*.pdb
+*.cache
+
+# Localization generated files
+*_xlf_rdd.xlf
+*_xlf_xf.xlf
+*_xlf_uh.xlf
+*_xlf_rrm.xlf
+
+# Native / intermediate files
+*.def
+*.ilk
+*.meta
+*.mdb
+
+# =========================================================
+# Node / React
+# =========================================================
+
+node_modules/
+
+dist/
+build/
+coverage/
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# =========================================================
+# Environment / local configuration
+# =========================================================
+
+.env
+.env.local
+.env.*.local
+
+# Keep example environment configuration
+!.env.example
+
+# =========================================================
+# OS
+# =========================================================
+
+.DS_Store
+Thumbs.db
+
+# =========================================================
+# IDE / Editor
+# =========================================================
+
+.vscode/
+*.swp
+*.swo
